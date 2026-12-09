@@ -21,7 +21,7 @@ background-color: #f8dfe8;
 }
 
 .welcome {
-color: #b77b91;
+color: #9c8172;
 font-size: 15px;
 letter-spacing: 2px;
 margin-bottom: 15px;
@@ -29,12 +29,12 @@ margin-bottom: 15px;
 
 h1 {
 font-size: 42px;
-color: #805866;
+color: #7a6a54;
 margin-bottom: 10px;
 }
 
 h1 span {
-color: #c17f9a;
+color: #c1a37f;
 }
 
 .subtitle {
@@ -71,7 +71,7 @@ flex-wrap: wrap;
 
 nav a {
 text-decoration: none;
-color: #805866;
+color: #7d6c57;
 background-color: #fffaf5;
 padding: 10px 24px;
 border-radius: 25px;
@@ -80,7 +80,7 @@ transition: 0.3s;
 }
 
 nav a:hover {
-background-color: #d9a8bc;
+background-color: #d9c1a8;
 color: white;
 transform: translateY(-3px);
 }
@@ -97,18 +97,18 @@ background-color: #fffdf9;
 padding: 35px;
 margin-bottom: 30px;
 border-radius: 20px;
-border: 1px solid #f1dce3;
+border: 1px solid #d4c7b4;
 box-shadow: 0 5px 15px rgba(170, 120, 140, 0.08);
 }
 
 h2 {
-color: #b77b91;
+color: #b79b7b;
 font-size: 28px;
 margin-bottom: 20px;
 }
 
 h2 span {
-color: #d9a8bc;
+color: #d9c4a8;
 }
 
 .card p {
@@ -126,14 +126,14 @@ flex-wrap: wrap;
 .hobby-box {
 flex: 1;
 min-width: 200px;
-background-color: #fbeaf0;
+background-color: #fbf5ea;
 padding: 22px;
 border-radius: 15px;
-border: 1px solid #f0d5e0;
+border: 1px solid #f0e4d5;
 }
 
 .hobby-box h3 {
-color: #a56d83;
+color: #665742;
 margin-bottom: 12px;
 }
 
@@ -151,8 +151,8 @@ background-color: #f8e6dc;
 footer {
 text-align: center;
 padding: 25px;
-background-color: #f3d5e0;
-color: #805866;
+background-color: #d9c6b4;
+color: #6b5647;
 font-size: 14px;
 }
 
